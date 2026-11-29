@@ -103,6 +103,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Blackbox](https://backbox.com/) - Network automation for the hybrid multi-cloud era (commercial).
 - [Nephio](https://nephio.org/) - Nephio’s goal is to deliver carrier-grade, simple, open, Kubernetes-based cloud native intent automation and common automation templates.
 - [GitNOps](https://github.com/mcgonagle/GitNops) - GitNops is an operational framework that takes DevOps best practices used for application development such as version control, collaboration, compliance, and CI/CD, and applies them to network automation.
+- [JackedIN](https://getpathprobe.com/jackedin/) - SSH, Telnet, and serial terminal with fleet command execution, config backup, and a built-in MCP server for Windows, Linux, and Raspberry Pi (Commercial; 72-hour trial).
 
 ## AI for Networking
 - [Cisco LLM Security Leaderboard](https://leaderboard.aidefense.cisco.com/methodology) - Comprehensive model safety and security rankings, including single-turn score, multi-turn score, and detailed metrics.
