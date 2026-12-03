@@ -188,6 +188,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [iptoolspro.com](https://iptoolspro.com) - Free browser-based network tools: IP lookup, DNS lookup, port checker, traceroute, MAC address lookup, VPN leak test, IP blacklist check, and more.
 - [Obelinf Toolkit](https://obelinf.com/toolkit/) - Free browser-based network toolkit with IP and subnet calculators, VLAN planning, device naming conventions, checklists, and reference tables.
 - [Valla DNS](https://valladns.com) - Free, no-signup browser-based DNS, WHOIS, propagation, SSL and email-health (SPF/DKIM/DMARC/MX) checker with a global propagation map.
+- [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker?utm_source=awesome-networking&utm_medium=github-list) - Free, no-signup check of A, AAAA, CNAME, MX, TXT and NS records: the domain's nameservers compared with Google, Cloudflare and Quad9 from New York, Amsterdam and Tel Aviv.
 
 ## DevNet Monitoring
 - [netdata](https://github.com/firehol/netdata) - Distributed real-time performance and health monitoring.
