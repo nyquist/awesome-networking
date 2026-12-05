@@ -77,6 +77,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 # Network Operations
 ## Network Change Management
+- [Network Change Planner](https://www.cybersecurityservicesgroup.com/tools/network-change-plan/) - Browser-based planner for documenting a network change's approvals, maintenance window, rollback, verification, and closeout; includes a plain-text template.
 - [Batfish](https://github.com/batfish/batfish) - Network configuration analysis tool that can find bugs and guarantee the correctness of (planned or current) network configurations.
 - [Oxidized](https://github.com/ytti/oxidized) - Network device configuration backup tool. It's a [RANCID](https://www.shrubbery.net/rancid/) replacement.
 - [Netshot](http://www.netfishers.onl/netshot) - Network configuration and compliance management software.
