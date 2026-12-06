@@ -166,7 +166,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [EVE-NG](https://www.eve-ng.net/) - The Emulated Virtual Environment For Network, Security and DevOps Professionals. There is a paid Professional Edition as well as a free [Community Edition](https://www.eve-ng.net/index.php/community/).
 - [natted.cloud](https://natted.cloud) - Browser-based networking labs built on Linux network namespaces, with BIRD2 for OSPF/BGP and iptables for firewalling and NAT. Build a topology, trace a packet hop by hop, or run real `ping`, `traceroute` and `birdc` against it. Free, no install.
 - [netlab](https://github.com/ipspace/netlab) - netlab is bringing infrastructure-as-code concepts to networking labs. You'll describe your high-level network topology and routing design in a YAML file, and the tools in this repository auto-define details.
-- [PNETLab](https://github.com/pnetlab/pnetlab_main) - Introducing the most powerful tool to create, share and practice Networking Lab with multi-vendors. 
+- [PNETLab](https://github.com/pnetlab/pnetlab_main) - Introducing the most powerful tool to create, share and practice Networking Lab with multi-vendors.
+- [zNetLaB](https://znetlab.com) - Browser-based network simulator with multi-vendor command lines (Cisco IOS/IOS-XE, NX-OS, IOS XR, Junos, Arista EOS) and 3000+ auto-checked guided labs from CCNA to CCIE level. Free tier, no install.
 
 # Related resources
 ## DevNet Tools
