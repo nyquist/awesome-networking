@@ -219,3 +219,4 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 
 - [Subnet Calculator](https://afrozahmad.com/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator with VLSM splitting, wildcard mask and binary view.
+- [PoE Budget Calculator](https://gadgetfinder.org/poe-budget-calculator) - Adds up per-port PoE/PoE+/PoE++ draw against a switch's power budget.
