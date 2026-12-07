@@ -162,6 +162,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) - Cisco's original (and in later years free) network simulation tool.
 - [CloudMyLab](https://cloudmylab.com) - Managed hosted labs for GNS3, EVE-NG and Cisco Modeling Labs on cloud or bare-metal (commercial); official EVE-NG hosting partner.
 - [containerlab](https://github.com/srl-labs/containerlab) - Container-based networking labs, though support has been added to integrate Virtual Machines (VMs).
+- [CyberWebEyeOS](https://cyberwebeyeos.com/en/cli-lab/) - Online network CLI lab in the browser: task-based labs for 13 vendor families, checked against simulated device state.
 - [dCloud](https://dcloud.cisco.com/) - Fully scripted, customizable environments available almost instantly in the cloud for free.
 - [EVE-NG](https://www.eve-ng.net/) - The Emulated Virtual Environment For Network, Security and DevOps Professionals. There is a paid Professional Edition as well as a free [Community Edition](https://www.eve-ng.net/index.php/community/).
 - [natted.cloud](https://natted.cloud) - Browser-based networking labs built on Linux network namespaces, with BIRD2 for OSPF/BGP and iptables for firewalling and NAT. Build a topology, trace a packet hop by hop, or run real `ping`, `traceroute` and `birdc` against it. Free, no install.
