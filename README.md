@@ -50,6 +50,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Pi-Hole](https://pi-hole.net/) - Network-wide ad blocking via your own Linux hardware.
 - [PortNox](https://www.portnox.com/pricing/) - Network Access Control as a Service (Commercial)
 - [Bunny.net](https://bunny.net/) - Global Content Delivery Platform
+- [Kage](https://gitlab.com/YKupriyanov/Kage) :fox_face: - Lightweight macOS menu-bar shield for encrypted DNS-over-TLS, TLS handshake privacy, and real-time threat blocking.
 
 ## Network Simulators and Traffic Generators
 - [GNS3](https://www.gns3.com/) - Network software emulator that allows the combination of virtual and real devices, used to simulate complex networks.
