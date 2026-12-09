@@ -167,6 +167,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [natted.cloud](https://natted.cloud) - Browser-based networking labs built on Linux network namespaces, with BIRD2 for OSPF/BGP and iptables for firewalling and NAT. Build a topology, trace a packet hop by hop, or run real `ping`, `traceroute` and `birdc` against it. Free, no install.
 - [netlab](https://github.com/ipspace/netlab) - netlab is bringing infrastructure-as-code concepts to networking labs. You'll describe your high-level network topology and routing design in a YAML file, and the tools in this repository auto-define details.
 - [PNETLab](https://github.com/pnetlab/pnetlab_main) - Introducing the most powerful tool to create, share and practice Networking Lab with multi-vendors. 
+- [RouteCrush Lab](https://routecrushlab.com/) - Browser-based troubleshooting labs on FRR virtual routers (OSPF, BGP, static routing), with a live view of each router's routing state.
 
 # Related resources
 ## DevNet Tools
