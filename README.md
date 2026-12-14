@@ -219,3 +219,4 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 
 - [Subnet Calculator](https://afrozahmad.com/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator with VLSM splitting, wildcard mask and binary view.
+- [Subnetting Cheat Sheet](https://cert900.com/subnetting-cheat-sheet) - CIDR prefixes with masks and host counts, block sizes, private and special IPv4 ranges, and IPv6 prefix rules on one page.
