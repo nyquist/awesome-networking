@@ -219,3 +219,4 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 
 - [Subnet Calculator](https://afrozahmad.com/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator with VLSM splitting, wildcard mask and binary view.
+- [Game Server Port & UFW Reference](https://github.com/YANW-RGB/game-server-ram-benchmarks) - Verified TCP/UDP port mappings, UFW firewall commands, and open CC-BY 4.0 JSON API for 72 multiplayer game servers.
