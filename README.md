@@ -219,3 +219,4 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 
 - [Subnet Calculator](https://afrozahmad.com/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator with VLSM splitting, wildcard mask and binary view.
+- [Networking Deep Dive](https://itplaybook.org/courses/networking-deep-dive/index.html) - Text course with audio narration in 14 chapters, from Ethernet and IP routing to TCP, DNS, HTTP, TLS, load balancing and cloud networking (commercial; chapter 1 free).
