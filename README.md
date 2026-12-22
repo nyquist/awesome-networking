@@ -219,3 +219,4 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 
 - [Subnet Calculator](https://afrozahmad.com/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator with VLSM splitting, wildcard mask and binary view.
+- [CloudFathom Subnet Calculator](https://cloudfathom.com/tools/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator that also shows usable IPs in AWS, Azure and Google Cloud subnets, with subnet splitting and CSV export.
