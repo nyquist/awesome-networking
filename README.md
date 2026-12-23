@@ -131,6 +131,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [BGPAlerter](https://github.com/nttgin/BGPalerter) - Self-configuring BGP monitoring tool
 - [xpresso](https://github.com/CiscoTestAutomation/xpresso) - the standard pyATS UI dashboard
 - [NexusFlowMeter](https://github.com/Collgamer0008/NexusFlowMeter) - high-performance network flow analysis tool that converts packet capture (PCAP) files into comprehensive flow-based insights, includes various productibity features. 
+- [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Latency and packet loss monitoring for an internet connection, built on SmokePing. Runs ping, DNS, TCP, and HTTP probes from a Raspberry Pi or a Linux host, with the history in Grafana.
 ## Security Monitoring
 - [cPacket](https://www.cpacket.com) - Performance monitoring solutions that deliver real-time analysis and coverage (Commercial).
 - [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmox-mail-gateway) - Open-source email security solution helping you to protect your mail server against all email threats the moment they emerge.
