@@ -38,16 +38,41 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 ### SD-WAN
 - [Silver Peak](https://www.silver-peak.com/) - SD-WAN Solution(Commercial).
+- [BIRD](https://bird.network.cz/) - Open-source BGP, OSPF, RIP and Babel routing daemon; a mainstay of route servers at internet exchange points.
+- [OpenBGPD](https://www.openbgpd.org/) - OpenBSD BGP daemon; a free alternative to commercial route reflectors, also packaged on other BSDs and Linux.
+- [ExaBGP](https://github.com/Exa-Networks/exabgp) - Programmatic BGP: announce and withdraw routes from scripts via a simple text configuration.
+
+## Switching
+- [Open vSwitch](https://www.openvswitch.org/) - Production-quality multilayer virtual switch; the standard switching layer in SDN and hypervisor networking.
+- [FD.io VPP](https://fd.io/) - Vector packet processing framework: userspace forwarding at high packet rates.
+- [DPDK](https://www.dpdk.org/) - Libraries and drivers for fast userspace packet processing; the base for most modern high-speed dataplanes.
 ## VPN
 - [Firezone](https://github.com/firezone/firezone) - Open-source VPN server and egress firewall for Linux built on WireGuard. Firezone is easy to set up (all dependencies are bundled thanks to Chef Omnibus), secure, performant, and self hostable.
 - [Pilot Protocol](https://github.com/TeoSlayer/pilotprotocol) - Overlay network stack for AI agents with virtual addresses, encrypted UDP tunnels (AES-256-GCM), NAT traversal, and mutual trust. Written in Go with zero dependencies.
 - [PiVPN](https://www.pivpn.io/) - Simplest OpenVPN setup and configuration, designed for Raspberry Pi.
 - [Tunnet](https://github.com/tunnetio/Tunnet) - Open-source private mesh networking with a self-hostable control plane, public tunnels, and identity-based access (source-available).
+- [WireGuard](https://www.wireguard.com/) - Fast, modern, formally verified VPN with a minimal codebase; in-kernel since Linux 5.6.
+- [Tailscale](https://tailscale.com/) - Zero-config WireGuard-based mesh VPN with SSO; free tier, commercial for advanced features.
+- [Headscale](https://github.com/juanfont/headscale) - Self-hosted coordination server implementing the Tailscale control plane.
+- [Netbird](https://github.com/netbirdio/netbird) - Open-source WireGuard-based mesh VPN with access control, private ACLs and SSO integration.
+- [OpenVPN](https://openvpn.net/) - The classic open-source SSL/TLS VPN server and client.
+- [strongSwan](https://www.strongswan.org/) - Cross-platform IPsec-based VPN solution with full IKEv1/IKEv2 support.
 
 ## Network Services
 - [Pi-Hole](https://pi-hole.net/) - Network-wide ad blocking via your own Linux hardware.
 - [PortNox](https://www.portnox.com/pricing/) - Network Access Control as a Service (Commercial)
 - [Bunny.net](https://bunny.net/) - Global Content Delivery Platform
+- [pfSense](https://www.pfsense.org/) - FreeBSD-based open-source firewall and routing distribution.
+- [OPNsense](https://opnsense.org/) - Open-source firewall and routing platform, forked from pfSense with a hardening focus.
+
+## DNS and DHCP Servers
+- [BIND9](https://www.isc.org/bind/) - The reference implementation of DNS: authoritative and recursive server from ISC.
+- [Unbound](https://www.nlnetlabs.nl/projects/unbound/about/) - Validating, recursive, caching DNS resolver.
+- [PowerDNS](https://www.powerdns.com/) - Authoritative and recursive DNS with database-backed zones and an API.
+- [CoreDNS](https://coredns.io/) - Plugin-chain DNS server; the DNS engine behind Kubernetes and many service meshes.
+- [Knot DNS](https://www.knot-dns.cz/) - High-performance authoritative-only DNS server.
+- [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) - Lightweight DNS forwarder and DHCP server for small networks.
+- [Kea DHCP](https://www.isc.org/kea/) - Modern DHCPv4/DHCPv6 server from ISC with a configuration API and hooks.
 
 ## Network Simulators and Traffic Generators
 - [GNS3](https://www.gns3.com/) - Network software emulator that allows the combination of virtual and real devices, used to simulate complex networks.
@@ -62,6 +87,11 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [pyNTM](https://pyntm.readthedocs.io/en/latest/index.html) - a network traffic modeler written in python 3.
 - [Aurora](https://github.com/Daniele-Cangi/Aurora) - A C++20 network research testbed for deterministic heterogeneous-network simulation and authenticated process-separated UDP transport emulation, with reproducible testing of fixed and bio-inspired adaptive protection policies.
 - [MIMIC Simulator](https://www.gambitcomm.com/site/products.php) - Simulates up to 100,000 SNMP, NetFlow/IPFIX, gNMI, Redfish/IPMI and IoT (MQTT, CoAP) devices on one server, to test network management, telemetry and monitoring applications (commercial).
+- [iperf3](https://github.com/esnet/iperf) - TCP, UDP and SCTP bandwidth measurement tool, the de facto standard for link benchmarking.
+- [Scapy](https://github.com/secdev/scapy) - Python library for crafting, sending, sniffing and dissecting packets.
+- [TRex](https://trex-tgn.cisco.com/) - Cisco's open-source traffic generator at scale, stateful and stateless.
+- [tcpreplay](https://github.com/appneta/tcpreplay) - Replay previously captured pcap traffic at arbitrary rates.
+- [hping3](https://github.com/antirez/hping) - Command-line packet crafting and network probing tool.
   
 ## Network Connectivity
 - [Packetfabric](https://packetfabric.com/) - Network as a service provider (commercial)
@@ -101,6 +131,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Nephio](https://nephio.org/) - Nephio’s goal is to deliver carrier-grade, simple, open, Kubernetes-based cloud native intent automation and common automation templates.
 - [GitNOps](https://github.com/mcgonagle/GitNops) - GitNops is an operational framework that takes DevOps best practices used for application development such as version control, collaboration, compliance, and CI/CD, and applies them to network automation.
 - [xpresso](https://github.com/CiscoTestAutomation/xpresso) - the standard pyATS UI dashboard
+- [Scrapli](https://github.com/scrapli/scrapli) - Python library for SSH/Telnet connections to network devices with structured, fast parsing; a modern alternative to Netmiko.
 
 ## AI for Networking
 - [NetClaw](https://github.com/automateyournetwork/netclaw) - A CCIE-level AI network engineering coworker, built on OpenClaw
@@ -129,6 +160,12 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Latency and packet loss monitoring for an internet connection, built on SmokePing. Runs ping, DNS, TCP, and HTTP probes from a Raspberry Pi or a Linux host, with the history in Grafana. 
 - [sping](https://github.com/LambdaBytes/sping) - Cross-platform ICMP/TCP connectivity diagnostics with multi-target monitoring, gateway/WAN context, and structured JSON output.
 - [Packet Communication Investigator](https://github.com/michoo/pci) - import network traffic into a graphtool to analyse packet interactions between machines and network.
+- [Zabbix](https://www.zabbix.com/) - Enterprise-class open-source monitoring for networks, servers and services.
+- [ntopng](https://github.com/ntop/ntopng) - Web-based network traffic analysis and flow monitoring.
+- [SmokePing](https://github.com/oetiker/SmokePing) - Latency and loss measurement with RRDtool graphing and alerting.
+- [vnStat](https://github.com/vergoh/vnstat) - Console-based network traffic monitor with persistent per-interface accounting.
+- [MRTG](https://oss.oetiker.ch/mrtg/) - The classic SNMP bandwidth graphing tool.
+- [Cacti](https://www.cacti.net/) - RRDtool-based network graphing and monitoring frontend.
 ## Security Monitoring
 - [cPacket](https://www.cpacket.com) - Performance monitoring solutions that deliver real-time analysis and coverage (Commercial).
 - [FastNetMon](https://fastnetmon.com/) - DDoS detection tool (Open Source or Commercial).
@@ -142,6 +179,9 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [wanguard-notify](https://github.com/Flowtriq/wanguard-notify) - Alert bridge for Andrisoft Wanguard that forwards DDoS attack notifications to Slack, Discord, PagerDuty, Telegram, Microsoft Teams, email, and webhooks.
 - [Arkime](https://github.com/arkime/arkime) - Arkime augments your current security infrastructure to store and index network traffic in standard PCAP format, providing fast, indexed access.
 - [SafePcap](https://omnipacket.com/safepcap) - GDPR and NISTIR 8053 Compliance for your Pcap files.
+- [Suricata](https://suricata.io/) - High-performance open-source IDS/IPS with full protocol analysis and file extraction.
+- [Snort](https://www.snort.org/) - The original open-source IDS/IPS.
+- [Security Onion](https://securityonion.net/) - Linux distribution for threat hunting and network security monitoring, bundling Suricata and Zeek.
 
 ## Network Inventory
 - [infrahub](https://github.com/opsmill/infrahub) -  Infrahub is a graph-based data management platform with built-in version control, CI workflows, peer review, and API access. It’s purpose-built to power reliable infrastructure automation at scale.
@@ -182,6 +222,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Open-source cross-platform GUI desktop client for FRP (fast reverse proxy), enabling NAT traversal without touching the command line.
 - [prt](https://github.com/rekurt/prt) - Terminal UI for inspecting network connections and identifying the processes using local ports on macOS and Linux.
 - [Valla DNS](https://valladns.com) - Free, no-signup browser-based DNS, WHOIS, propagation, SSL and email-health (SPF/DKIM/DMARC/MX) checker with a global propagation map.
+- [iproute2](https://github.com/shemminger/iproute2) - The Linux networking toolbox: ip, ss and tc for interfaces, routes, sockets and traffic control.
 
 ## DevNet Monitoring
 - [netdata](https://github.com/firehol/netdata) - Distributed real-time performance and health monitoring.
