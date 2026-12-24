@@ -59,9 +59,6 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Network-Conditions-Emulator](https://github.com/marty90/Network-Conditions-Emulator) - Artificially limit uplink and downlink bandwidth, delay and loss rate on selected interfaces.
 - [snabb](https://github.com/snabbco/snabb) - Snabb (formerly "Snabb Switch") is a simple and fast packet networking toolkit.
 - [vqfx10k-vagrant](https://github.com/juniper/vqfx10k-vagrant) - Vagrant files to bring up Juniper virtual QFX instances.
-- [Packet Communication Investigator](https://github.com/michoo/pci) - import network traffic into a graphtool to analyse packet interactions between machines and network.
-- [SafePcap](https://omnipacket.com/safepcap) - GDPR and NISTIR 8053 Compliance for your Pcap files.
-- [Arkime](https://github.com/arkime/arkime) - Arkime augments your current security infrastructure to store and index network traffic in standard PCAP format, providing fast, indexed access.
 - [pyNTM](https://pyntm.readthedocs.io/en/latest/index.html) - a network traffic modeler written in python 3.
 - [Aurora](https://github.com/Daniele-Cangi/Aurora) - A C++20 network research testbed for deterministic heterogeneous-network simulation and authenticated process-separated UDP transport emulation, with reproducible testing of fixed and bio-inspired adaptive protection policies.
 - [MIMIC Simulator](https://www.gambitcomm.com/site/products.php) - Simulates up to 100,000 SNMP, NetFlow/IPFIX, gNMI, Redfish/IPMI and IoT (MQTT, CoAP) devices on one server, to test network management, telemetry and monitoring applications (commercial).
@@ -103,6 +100,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Blackbox](https://backbox.com/) - Network automation for the hybrid multi-cloud era (commercial).
 - [Nephio](https://nephio.org/) - Nephio’s goal is to deliver carrier-grade, simple, open, Kubernetes-based cloud native intent automation and common automation templates.
 - [GitNOps](https://github.com/mcgonagle/GitNops) - GitNops is an operational framework that takes DevOps best practices used for application development such as version control, collaboration, compliance, and CI/CD, and applies them to network automation.
+- [xpresso](https://github.com/CiscoTestAutomation/xpresso) - the standard pyATS UI dashboard
 
 ## AI for Networking
 - [NetClaw](https://github.com/automateyournetwork/netclaw) - A CCIE-level AI network engineering coworker, built on OpenClaw
@@ -127,11 +125,10 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [vFlow](https://github.com/EdgeCast/vflow) - High-performance, scalable and reliable IPFIX, sFlow and Netflow collector (written in pure Golang).
 - [goFlow](https://github.com/cloudflare/goflow) - a NetFlow/IPFIX/sFlow collector in Go.
 - [BGPAlerter](https://github.com/nttgin/BGPalerter) - Self-configuring BGP monitoring tool
-- [xpresso](https://github.com/CiscoTestAutomation/xpresso) - the standard pyATS UI dashboard
-- [NexusFlowMeter](https://github.com/Collgamer0008/NexusFlowMeter) - high-performance network flow analysis tool that converts packet capture (PCAP) files into comprehensive flow-based insights, includes various productibity features.
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted HTTP/TCP availability and response-time monitoring with TLS certificate and domain expiry checks and status pages.
 - [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Latency and packet loss monitoring for an internet connection, built on SmokePing. Runs ping, DNS, TCP, and HTTP probes from a Raspberry Pi or a Linux host, with the history in Grafana. 
 - [sping](https://github.com/LambdaBytes/sping) - Cross-platform ICMP/TCP connectivity diagnostics with multi-target monitoring, gateway/WAN context, and structured JSON output.
+- [Packet Communication Investigator](https://github.com/michoo/pci) - import network traffic into a graphtool to analyse packet interactions between machines and network.
 ## Security Monitoring
 - [cPacket](https://www.cpacket.com) - Performance monitoring solutions that deliver real-time analysis and coverage (Commercial).
 - [FastNetMon](https://fastnetmon.com/) - DDoS detection tool (Open Source or Commercial).
@@ -143,6 +140,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
   - [zeek2es](https://github.com/corelight/zeek2es) - A Zeek log to Elastic/OpenSearch log converter.
 - [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local CLI that audits the smart home devices on your own network: who each one talks to, unencrypted traffic, open ports, default credentials and known CVEs, with an A to F grade and an HTML report.
 - [wanguard-notify](https://github.com/Flowtriq/wanguard-notify) - Alert bridge for Andrisoft Wanguard that forwards DDoS attack notifications to Slack, Discord, PagerDuty, Telegram, Microsoft Teams, email, and webhooks.
+- [Arkime](https://github.com/arkime/arkime) - Arkime augments your current security infrastructure to store and index network traffic in standard PCAP format, providing fast, indexed access.
+- [SafePcap](https://omnipacket.com/safepcap) - GDPR and NISTIR 8053 Compliance for your Pcap files.
 
 ## Network Inventory
 - [infrahub](https://github.com/opsmill/infrahub) -  Infrahub is a graph-based data management platform with built-in version control, CI workflows, peer review, and API access. It’s purpose-built to power reliable infrastructure automation at scale.
