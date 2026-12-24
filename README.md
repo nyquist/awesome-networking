@@ -105,10 +105,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [GitNOps](https://github.com/mcgonagle/GitNops) - GitNops is an operational framework that takes DevOps best practices used for application development such as version control, collaboration, compliance, and CI/CD, and applies them to network automation.
 
 ## AI for Networking
-- [Cisco LLM Security Leaderboard](https://leaderboard.aidefense.cisco.com/methodology) - Comprehensive model safety and security rankings, including single-turn score, multi-turn score, and detailed metrics.
 - [NetClaw](https://github.com/automateyournetwork/netclaw) - A CCIE-level AI network engineering coworker, built on OpenClaw
 - [NetPilot](https://www.netpilot.io) - AI agent that designs, builds, and validates multi-vendor network labs from a plain-English prompt, on real NOSes (Cisco, Juniper, Arista, Nokia, and more) via containerlab.
-- [DefenseClaw](https://github.com/cisco-ai-defense/defenseclaw) - DefenseClaw is the enterprise governance layer for OpenClaw
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) - MCP server for GenieACS, the open-source TR-069 ACS: lets an AI assistant search routers, ONTs and other CPE devices, read their parameters, tasks and faults, and reboot them, push firmware or set parameters.
 
 ## Network Monitoring
@@ -136,17 +134,14 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [sping](https://github.com/LambdaBytes/sping) - Cross-platform ICMP/TCP connectivity diagnostics with multi-target monitoring, gateway/WAN context, and structured JSON output.
 ## Security Monitoring
 - [cPacket](https://www.cpacket.com) - Performance monitoring solutions that deliver real-time analysis and coverage (Commercial).
-- [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmox-mail-gateway) - Open-source email security solution helping you to protect your mail server against all email threats the moment they emerge.
 - [FastNetMon](https://fastnetmon.com/) - DDoS detection tool (Open Source or Commercial).
 - [Flowtriq](https://github.com/Flowtriq/flowtriq-pfsense-opnsense) - Commercial DDoS detection for pfSense, OPNsense, and VyOS routers via NetFlow export, with real-time alerting and automated mitigation.
-- [PyREBox](https://github.com/Cisco-Talos/pyrebox) - Python scriptable Reverse Engineering Sandbox, a Virtual Machine instrumentation and inspection framework based on QEMU.
 - [Canary](https://canary.tools/) - Honeypot solution (commercial).
 - [CanaryTokens](https://canarytokens.org/generate) - Free honeytoken.
 - [Malcolm](https://github.com/idaholab/Malcolm) - Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files) and Zeek logs.
 - [Zeek](https://zeek.org/) - Zeek is an open source network security monitoring tool.
   - [zeek2es](https://github.com/corelight/zeek2es) - A Zeek log to Elastic/OpenSearch log converter.
 - [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local CLI that audits the smart home devices on your own network: who each one talks to, unencrypted traffic, open ports, default credentials and known CVEs, with an A to F grade and an HTML report.
-- [DrKeithJones.com](https://drkeithjones.com) - Keith Jones' blog on cyber security and security monitoring.
 - [wanguard-notify](https://github.com/Flowtriq/wanguard-notify) - Alert bridge for Andrisoft Wanguard that forwards DDoS attack notifications to Slack, Discord, PagerDuty, Telegram, Microsoft Teams, email, and webhooks.
 
 ## Network Inventory
@@ -177,25 +172,16 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 
 # Related resources
 ## DevNet Tools
-- [Celery](http://www.celeryproject.org/) - Asynchronous task queue/job queue based on distributed message passing. It is focused on real-time operation, but supports scheduling as well.
-- [Ajenti](https://ajenti.org/) - Manage a remote Linux box at any time using everyday tools like a web terminal, text editor, file manager and others.
-- [Proxmox Virtual Environment](https://www.proxmox.com/en/proxmox-ve) - Open-source platform for enterprise virtualization that tightly integrates KVM hypervisor and LXC containers, software-defined storage and networking functionality on a single platform, and easily manages high availability clusters and disaster recovery tools with the built-in web management interface.
 - [ops_tcpdump_handler](https://github.com/cerner/ops_tcpdump_handler) - Chef Cookbook to test network connectivity .
 - [chromaterm](https://github.com/hSaria/ChromaTerm) - ChromaTerm is a Python module and script used for coloring the output to terminals.
-- [telnetmyip.com](https://telnetmyip.com/) - Simple service that returns your source IP information in a json format.
-- [icanhaztraceroute.com](https://icanhaztraceroute.com/) - Simple service that returns a traceroute back to your source IP.
-- [Who is my ISP?](https://www.whoismyisp.org) - Simple service that shows the ISP of an IP.
+- [telnetmyip.com](https://telnetmyip.com/) - Get your public IP over telnet or SSH with a JSON reply; ipv4. and ipv6. endpoints test a specific IP stack.
 - [IPWho](https://www.ipwho.org) - IP geolocation API providing IPv4 and IPv6 location, ASN and ISP information, with a free plan.
 - [NsLookup.io](https://www.nslookup.io) - Simple service that shows all DNS records for a domain name.
 - [Topolograph](https://topolograph.com/) - Network visualization and analytics platform that reconstructs OSPF and IS-IS topologies from LSDB data. Supports offline analysis, topology comparison, what-if scenarios and historical event tracking.
 - [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking and diagnostics CLI.
 - [netshoot](https://github.com/nicolaka/netshoot) - a Docker + Kubernetes network trouble-shooting swiss-army container.
-- [DNSlookup](https://dnslookup.pro/) - Easy DNS lookup Tools
-- [What is my isp](https://whois-myisp.com/) -  tool to find ISP name
-- [iptoolspro.com](https://iptoolspro.com) - Free browser-based network tools: IP lookup, DNS lookup, port checker, traceroute, MAC address lookup, VPN leak test, IP blacklist check, and more.
 - [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Open-source cross-platform GUI desktop client for FRP (fast reverse proxy), enabling NAT traversal without touching the command line.
 - [prt](https://github.com/rekurt/prt) - Terminal UI for inspecting network connections and identifying the processes using local ports on macOS and Linux.
-- [Obelinf Toolkit](https://obelinf.com/toolkit/) - Free browser-based network toolkit with IP and subnet calculators, VLAN planning, device naming conventions, checklists, and reference tables.
 - [Valla DNS](https://valladns.com) - Free, no-signup browser-based DNS, WHOIS, propagation, SSL and email-health (SPF/DKIM/DMARC/MX) checker with a global propagation map.
 
 ## DevNet Monitoring
@@ -211,12 +197,6 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Graylog](https://www.graylog.org/) - Parse and enrich logs, wire data, and event data from any data source (Commercial, Free for less than 5GB/day).
 - [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring with ICMP, TCP, UDP, DNS, NTP, TLS certificate and SNMP (v1/v2c/v3, OID value) checks. Private agents probe hosts inside a LAN and connect out to the server over WebSocket.
 
-## DevNet Knowledgebase
-- [ITGlue](https://www.itglue.com/) - IT focused documentation solution (Commercial).
-
-## DevNet Inventory
-- [Snipe IT](https://snipeitapp.com/) - Open Source Asset Management tool.
-
 ## Knowledge Resources
 - [Packet Pushers Podcast](https://packetpushers.net/) - Podcast about data networking by network architects. Deeply technical & unabashedly nerdy.
 - [Risky Business Podcast](https://risky.biz/) - Features news and in-depth commentary from security industry luminaries.
@@ -224,8 +204,4 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Cisco DevNet Basics](https://developer.cisco.com/video/net-prog-basics) - Learn network programmability basics.
 - [Cisco Tools](https://www.cisco.com/c/en/us/support/web/tools-catalog.html) - List of Cisco tools maintained by Cisco.
 - [Juniper Day One Books](https://www.juniper.net/documentation/jnbooks/us/en/day-one-books) - Day One Books cover networking technologies using step-by-step instructions and practical examples written by working engineers
-- [Network Lab Pro Edition](https://chaithu-lets-code.github.io/SubnetPro) - Network reference and utilities
 
-
-
-- [Subnet Calculator](https://afrozahmad.com/subnet-calculator/) - Free IPv4 and IPv6 subnet calculator with VLSM splitting, wildcard mask and binary view.

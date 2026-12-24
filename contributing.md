@@ -17,6 +17,8 @@ This is a curated list for network professionals. Every entry must justify its p
 ### Scope
 - This list is for people who design, implement, and operate networks under their own administration, at any scale: a homelab, a campus, a service provider network. Scale does not matter; the operator role does. Tools that act on a network you administer are in scope even if they are simple.
 - Tools that manage or monitor only the single end-user device they run on (desktop utilities, personal connection monitors) are out of scope.
+- Consumer "what is my IP/ISP" services are out of scope unless they expose the lookup over a non-HTTP transport (telnet, SSH, DNS) or in a machine-readable format (JSON, YAML, plain text) suitable for automation.
+- External-vantage checkers (DNS propagation, certificate validity, mail authentication, port reachability) of the reader's own infrastructure are in scope; consumer self-checking utilities (VPN leak tests and the like) are not.
 - Security-adjacent tools are welcome when they help operate your own network (audit, hardening, monitoring). Tools whose primary value is scanning or manipulating devices or networks you do not administer are out of scope.
 
 ### Standing out
