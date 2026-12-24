@@ -36,8 +36,6 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [VyOS](https://vyos.io/) - Open source network operating system that can be installed on physical hardware or a virtual machine on your own server, or a cloud platform.
 
-### SD-WAN
-- [Silver Peak](https://www.silver-peak.com/) - SD-WAN Solution(Commercial).
 - [BIRD](https://bird.network.cz/) - Open-source BGP, OSPF, RIP and Babel routing daemon; a mainstay of route servers at internet exchange points.
 - [OpenBGPD](https://www.openbgpd.org/) - OpenBSD BGP daemon; a free alternative to commercial route reflectors, also packaged on other BSDs and Linux.
 - [ExaBGP](https://github.com/Exa-Networks/exabgp) - Programmatic BGP: announce and withdraw routes from scripts via a simple text configuration.
