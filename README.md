@@ -32,10 +32,9 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 
 # Network Implementation
 ## Routing
-includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [BIRD](https://bird.network.cz/) - Open-source BGP, OSPF, RIP and Babel routing daemon; a mainstay of route servers at internet exchange points.
 - [ExaBGP](https://github.com/Exa-Networks/exabgp) - Programmatic BGP: announce and withdraw routes from scripts via a simple text configuration.
-- [Free Range Routing](https://frrouting.org/) - IP routing protocol suite for Linux and Unix platforms which
+- [Free Range Routing](https://frrouting.org/) - IP routing protocol suite for Linux and Unix platforms which includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [OpenBGPD](https://www.openbgpd.org/) - OpenBSD BGP daemon; a free alternative to commercial route reflectors, also packaged on other BSDs and Linux.
 - [VyOS](https://vyos.io/) - Open source network operating system that can be installed on physical hardware or a virtual machine on your own server, or a cloud platform.
 
@@ -99,9 +98,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 # Network Operations
 
 ## Network Change Management
-	multiple devices.
 - [Batfish](https://github.com/batfish/batfish) - Network configuration analysis tool that can find bugs and guarantee the correctness of (planned or current) network configurations.
-- [fetchconfig](https://github.com/udhos/fetchconfig) - fetchconfig is a Perl script for retrieving configuration of
+- [fetchconfig](https://github.com/udhos/fetchconfig) - fetchconfig is a Perl script for retrieving configuration of multiple devices.
 - [Jazigo](https://github.com/udhos/jazigo) - Jazigo is a tool written in Go for retrieving configuration for multiple devices, similar to rancid, fetchconfig, oxidized, Sweet.
 - [Jerikan](https://github.com/jerikan-network/cmdb) - a configuration management system for network teams
 - [Netshot](https://github.com/netshot-net/Netshot) - Network configuration and compliance management software.
@@ -163,7 +161,6 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [vnStat](https://github.com/vergoh/vnstat) - Console-based network traffic monitor with persistent per-interface accounting.
 - [Zabbix](https://www.zabbix.com/) - Enterprise-class open-source monitoring for networks, servers and services.
 ## Security Monitoring
-  - [zeek2es](https://github.com/corelight/zeek2es) - A Zeek log to Elastic/OpenSearch log converter.
 - [Arkime](https://github.com/arkime/arkime) - Arkime augments your current security infrastructure to store and index network traffic in standard PCAP format, providing fast, indexed access.
 - [Canary](https://canary.tools/) - Honeypot solution (commercial).
 - [CanaryTokens](https://canarytokens.org/generate) - Free honeytoken.
@@ -178,6 +175,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Suricata](https://suricata.io/) - High-performance open-source IDS/IPS with full protocol analysis and file extraction.
 - [wanguard-notify](https://github.com/Flowtriq/wanguard-notify) - Alert bridge for Andrisoft Wanguard that forwards DDoS attack notifications to Slack, Discord, PagerDuty, Telegram, Microsoft Teams, email, and webhooks.
 - [Zeek](https://zeek.org/) - Zeek is an open source network security monitoring tool.
+- [zeek2es](https://github.com/corelight/zeek2es) - A Zeek log to Elastic/OpenSearch log converter.
 
 ## Network Inventory
 - [drawthe.net](https://github.com/cidrblock/drawthe.net) - Draws network diagrams dynamically from a text file describing the placement, layout and icons.
