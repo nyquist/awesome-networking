@@ -8,20 +8,20 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
   - [Switching](#switching)
   - [VPN](#vpn)
   - [Network Services](#network-services)
+  - [DNS and DHCP Servers](#dns-and-dhcp-servers)
   - [Network Simulators and Traffic Generators](#network-simulators-and-traffic-generators)
   - [Network Connectivity](#network-connectivity)
 - [Network Operations](#network-operations)
   - [Network Change Management](#network-change-management)
   - [Network Automation](#network-automation)
+  - [AI for Networking](#ai-for-networking)
   - [Network Monitoring](#network-monitoring)
   - [Security Monitoring](#security-monitoring)
   - [Network Inventory](#network-inventory)
-  - [Networking Labs](#networking-labs)
-- [Related resources](#related-resources)
-  - [DevNet Tools](#devnet-tools)
-  - [DevNet Monitoring](#devnet-monitoring)
-  - [DevNet Knowledgebase](#devnet-knowledgebase)
-  - [DevNet Inventory](#devnet-inventory)
+- [Networking Labs](#networking-labs)
+- [Related Resources](#related-resources)
+  - [Networking Utilities](#networking-utilities)
+  - [Systems Monitoring](#systems-monitoring)
   - [Knowledge Resources](#knowledge-resources)
 
 # Network Design Resources
@@ -190,8 +190,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [phpipam](https://phpipam.net/) - Open-source web IP address management application (IPAM).
 - [TopoAI](https://www.topoai.cc/) - AI-assisted network topology diagram drafts from sanitized natural-language infrastructure scenarios for documentation and handoffs.
 
-## Networking Labs
-# Related resources
+# Networking Labs
+# Related Resources
 - [Cisco DevNet Labs](https://developer.cisco.com/site/sandbox/) - Cisco's sandboxing environment.
 - [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) - Cisco's original (and in later years free) network simulation tool.
 - [CloudMyLab](https://cloudmylab.com) - Managed hosted labs for GNS3, EVE-NG and Cisco Modeling Labs on cloud or bare-metal (commercial); official EVE-NG hosting partner.
@@ -206,7 +206,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [PNETLab](https://github.com/pnetlab/pnetlab_main) - Introducing the most powerful tool to create, share and practice Networking Lab with multi-vendors.
 - [zNetLaB](https://znetlab.com) - Browser-based network simulator with multi-vendor command lines (Cisco IOS/IOS-XE, NX-OS, IOS XR, Junos, Arista EOS) and 3000+ auto-checked guided labs from CCNA to CCIE level. Free tier, no install.
 
-## DevNet Tools
+## Networking Utilities
 - [chromaterm](https://github.com/hSaria/ChromaTerm) - ChromaTerm is a Python module and script used for coloring the output to terminals.
 - [iproute2](https://github.com/shemminger/iproute2) - The Linux networking toolbox: ip, ss and tc for interfaces, routes, sockets and traffic control.
 - [IPWho](https://www.ipwho.org) - IP geolocation API providing IPv4 and IPv6 location, ASN and ISP information, with a free plan.
@@ -220,7 +220,7 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Topolograph](https://topolograph.com/) - Network visualization and analytics platform that reconstructs OSPF and IS-IS topologies from LSDB data. Supports offline analysis, topology comparison, what-if scenarios and historical event tracking.
 - [Valla DNS](https://valladns.com) - Free, no-signup browser-based DNS, WHOIS, propagation, SSL and email-health (SPF/DKIM/DMARC/MX) checker with a global propagation map.
 
-## DevNet Monitoring
+## Systems Monitoring
   - [Elasticsearch](https://github.com/elastic/elasticsearch) - Open Source, Distributed, RESTful Search Engine.
   - [LogStash](https://github.com/elastic/logstash) - Transport and process your logs, events, or other data.
   - [Kibana](https://github.com/elastic/kibana) - Analytics and search dashboard for Elasticsearch.
