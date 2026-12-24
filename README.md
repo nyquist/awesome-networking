@@ -67,7 +67,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [Arkime](https://github.com/arkime/arkime) - Arkime augments your current security infrastructure to store and index network traffic in standard PCAP format, providing fast, indexed access.
 - [pyNTM](https://pyntm.readthedocs.io/en/latest/index.html) - a network traffic modeler written in python 3.
 - [Aurora](https://github.com/Daniele-Cangi/Aurora) - A C++20 network research testbed for deterministic heterogeneous-network simulation and authenticated process-separated UDP transport emulation, with reproducible testing of fixed and bio-inspired adaptive protection policies.
-
+- [MIMIC Simulator](https://www.gambitcomm.com/site/products.php) - Simulates up to 100,000 SNMP, NetFlow/IPFIX, gNMI, Redfish/IPMI and IoT (MQTT, CoAP) devices on one server, to test network management, telemetry and monitoring applications (commercial).
+  
 ## Network Connectivity
 - [Packetfabric](https://packetfabric.com/) - Network as a service provider (commercial)
 - [Prosimo](https://prosimo.io/) - Autonomous Multi-Cloud Network (commercial)
