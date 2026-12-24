@@ -91,12 +91,12 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [vqfx10k-vagrant](https://github.com/juniper/vqfx10k-vagrant) - Vagrant files to bring up Juniper virtual QFX instances.
   
 ## Network Connectivity
-# Network Operations
 - [Megaport](https://www.megaport.com/) - Network as a Service (NaaS) platform (commercial)
 - [OTDR Master](https://otdrmaster.com/en) - Browser-based viewer for fiber OTDR trace files (.sor, .trc, .tst and other vendor formats): trace, events, cursor measurements, PDF report (free, optional paid plan)
 - [Packetfabric](https://packetfabric.com/) - Network as a service provider (commercial)
-- [Prosimo](https://prosimo.io/) - Autonomous Multi-Cloud Network (commercial)
 - [Subtelforum Online Map](https://subtelforum.com/online-map/) - Submarine cables map
+
+# Network Operations
 
 ## Network Change Management
 	multiple devices.
@@ -159,7 +159,6 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [ToDD](https://github.com/toddproject/todd) - Distributed, testing-on-demand system focused on testing network related conditions.
 - [UDPing](https://github.com/yahoo/UDPing) - Measure latency and packet loss across a link.
 - [Vaping](https://github.com/20c/vaping) - vaping is a healthy alternative to smokeping.
-- [veryflow](https://www.veriflow.net/) - Continuous network verification system.
 - [vFlow](https://github.com/EdgeCast/vflow) - High-performance, scalable and reliable IPFIX, sFlow and Netflow collector (written in pure Golang).
 - [vnStat](https://github.com/vergoh/vnstat) - Console-based network traffic monitor with persistent per-interface accounting.
 - [Zabbix](https://www.zabbix.com/) - Enterprise-class open-source monitoring for networks, servers and services.
@@ -191,7 +190,6 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [TopoAI](https://www.topoai.cc/) - AI-assisted network topology diagram drafts from sanitized natural-language infrastructure scenarios for documentation and handoffs.
 
 # Networking Labs
-# Related Resources
 - [Cisco DevNet Labs](https://developer.cisco.com/site/sandbox/) - Cisco's sandboxing environment.
 - [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) - Cisco's original (and in later years free) network simulation tool.
 - [CloudMyLab](https://cloudmylab.com) - Managed hosted labs for GNS3, EVE-NG and Cisco Modeling Labs on cloud or bare-metal (commercial); official EVE-NG hosting partner.
@@ -205,6 +203,8 @@ includes protocol daemons for BGP, IS-IS, LDP, OSPF, PIM, and RIP.
 - [netlab](https://github.com/ipspace/netlab) - netlab is bringing infrastructure-as-code concepts to networking labs. You'll describe your high-level network topology and routing design in a YAML file, and the tools in this repository auto-define details.
 - [PNETLab](https://github.com/pnetlab/pnetlab_main) - Introducing the most powerful tool to create, share and practice Networking Lab with multi-vendors.
 - [zNetLaB](https://znetlab.com) - Browser-based network simulator with multi-vendor command lines (Cisco IOS/IOS-XE, NX-OS, IOS XR, Junos, Arista EOS) and 3000+ auto-checked guided labs from CCNA to CCIE level. Free tier, no install.
+
+# Related Resources
 
 ## Networking Utilities
 - [chromaterm](https://github.com/hSaria/ChromaTerm) - ChromaTerm is a Python module and script used for coloring the output to terminals.
