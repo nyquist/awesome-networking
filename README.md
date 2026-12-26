@@ -159,6 +159,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [Vaping](https://github.com/20c/vaping) - vaping is a healthy alternative to smokeping.
 - [vFlow](https://github.com/EdgeCast/vflow) - High-performance, scalable and reliable IPFIX, sFlow and Netflow collector (written in pure Golang).
 - [vnStat](https://github.com/vergoh/vnstat) - Console-based network traffic monitor with persistent per-interface accounting.
+- [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) - Desktop app that monitors the network path to several hosts at once: per-hop packet loss and latency over time, the hop where the loss starts, the route on a world map and a report for the ISP.
 - [Zabbix](https://www.zabbix.com/) - Enterprise-class open-source monitoring for networks, servers and services.
 ## Security Monitoring
 - [Arkime](https://github.com/arkime/arkime) - Arkime augments your current security infrastructure to store and index network traffic in standard PCAP format, providing fast, indexed access.
