@@ -28,7 +28,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [Arista Design and Deployment Guides](https://www.arista.com/en/solutions/design-guides)
 - [Cisco Design Zone](https://www.cisco.com/c/en/us/solutions/design-zone.html#~stickynav=1)
 - [Cumulus Linux Documentation](https://docs.nvidia.com/networking-ethernet-software/cumulus-linux/)
-- [Juniper Solution Center](https://www.juniper.net/documentation/en_US/release-independent/solutions/information-products/pathway-pages/solutions/index.html)
+- [Juniper Networks Documentation](https://networkingdocs.hpe.com/documentation/juniper/)
 
 # Network Implementation
 ## Routing
