@@ -26,9 +26,12 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 
 # Network Design Resources
 - [Arista Design and Deployment Guides](https://www.arista.com/en/solutions/design-guides)
+- [Aruba Validated Solution Guides](https://arubanetworking.hpe.com/techdocs/VSG/) - Validated campus and data center design guides for HPE Aruba Networking solutions.
 - [Cisco Design Zone](https://www.cisco.com/c/en/us/solutions/design-zone.html#~stickynav=1)
 - [Cumulus Linux Documentation](https://docs.nvidia.com/networking-ethernet-software/cumulus-linux/)
+- [Fortinet Document Library](https://docs.fortinet.com/) - Official Fortinet documentation, including architecture and design guides for SD-WAN, campus, and data center deployments.
 - [Juniper Solution Center](https://www.juniper.net/documentation/en_US/release-independent/solutions/information-products/pathway-pages/solutions/index.html)
+- [Nokia Validated Designs Hub](https://documentation.nokia.com/networks-design-hub/data-center-networks.html) - Rigorously tested, automation-ready data center network architectures.
 
 # Network Implementation
 ## Routing
