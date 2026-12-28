@@ -214,6 +214,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [IPWho](https://www.ipwho.org) - IP geolocation API providing IPv4 and IPv6 location, ASN and ISP information, with a free plan.
 - [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Open-source cross-platform GUI desktop client for FRP (fast reverse proxy), enabling NAT traversal without touching the command line.
 - [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking and diagnostics CLI.
+- [net-path-probe](https://github.com/brigadirfound/net-path-probe) - Zero-dependency Python CLI for multi-protocol network path diagnostics (UDP DNS, ICMP, TCP+TLS 1.3, QUIC/UDP, and Path MTU).
 - [netshoot](https://github.com/nicolaka/netshoot) - a Docker + Kubernetes network trouble-shooting swiss-army container.
 - [NsLookup.io](https://www.nslookup.io) - Simple service that shows all DNS records for a domain name.
 - [ops_tcpdump_handler](https://github.com/cerner/ops_tcpdump_handler) - Chef Cookbook to test network connectivity .
