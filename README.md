@@ -221,6 +221,8 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [telnetmyip.com](https://telnetmyip.com/) - Get your public IP over telnet or SSH with a JSON reply; ipv4. and ipv6. endpoints test a specific IP stack.
 - [Topolograph](https://topolograph.com/) - Network visualization and analytics platform that reconstructs OSPF and IS-IS topologies from LSDB data. Supports offline analysis, topology comparison, what-if scenarios and historical event tracking.
 - [Valla DNS](https://valladns.com) - Free, no-signup browser-based DNS, WHOIS, propagation, SSL and email-health (SPF/DKIM/DMARC/MX) checker with a global propagation map.
+* [IPMapper](https://github.com/anxkhn/IPMapper) - Fast offline IPv4/IPv6-to-country lookup in Python (and [Rust](https://github.com/anxkhn/ipmapper-rs)) using public RIR delegated files, with an interactive global RIR map and edge lookup API.
+
 
 ## Systems Monitoring
   - [Elasticsearch](https://github.com/elastic/elasticsearch) - Open Source, Distributed, RESTful Search Engine.
