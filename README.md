@@ -133,6 +133,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 
 ## AI for Networking
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) - MCP server for GenieACS, the open-source TR-069 ACS: lets an AI assistant search routers, ONTs and other CPE devices, read their parameters, tasks and faults, and reboot them, push firmware or set parameters.
+- [NetAI Directory](https://netai-directory.pages.dev) - Free directory of AI use cases, agents and MCP servers for network engineers, each linked to its public source.
 - [NetClaw](https://github.com/automateyournetwork/netclaw) - A CCIE-level AI network engineering coworker, built on OpenClaw
 - [NetPilot](https://www.netpilot.io) - AI agent that designs, builds, and validates multi-vendor network labs from a plain-English prompt, on real NOSes (Cisco, Juniper, Arista, Nokia, and more) via containerlab.
 
