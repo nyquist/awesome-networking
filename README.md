@@ -177,6 +177,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [Security Onion](https://securityonion.net/) - Linux distribution for threat hunting and network security monitoring, bundling Suricata and Zeek.
 - [Snort](https://www.snort.org/) - The original open-source IDS/IPS.
 - [Suricata](https://suricata.io/) - High-performance open-source IDS/IPS with full protocol analysis and file extraction.
+- [tcpcat](https://github.com/NycolazSec/tcpcat) - Port scanner for the servers you administer: checks what is reachable against exposure rules written in YAML, reports the gaps in CI, and tests the ports of an earlier scan again to confirm each fix.
 - [wanguard-notify](https://github.com/Flowtriq/wanguard-notify) - Alert bridge for Andrisoft Wanguard that forwards DDoS attack notifications to Slack, Discord, PagerDuty, Telegram, Microsoft Teams, email, and webhooks.
 - [Zeek](https://zeek.org/) - Zeek is an open source network security monitoring tool.
 - [zeek2es](https://github.com/corelight/zeek2es) - A Zeek log to Elastic/OpenSearch log converter.
