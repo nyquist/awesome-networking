@@ -59,6 +59,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 
 ## Network Services
 - [Bunny.net](https://bunny.net/) - Global Content Delivery Platform
+- [MikroRadius](https://mikroradius.com) - Cloud RADIUS, Wi-Fi vouchers, captive portal and PPPoE management for MikroTik RouterOS, free tier for 1 router.
 - [OPNsense](https://opnsense.org/) - Open-source firewall and routing platform, forked from pfSense with a hardening focus.
 - [pfSense](https://www.pfsense.org/) - FreeBSD-based open-source firewall and routing distribution.
 - [Pi-Hole](https://pi-hole.net/) - Network-wide ad blocking via your own Linux hardware.
