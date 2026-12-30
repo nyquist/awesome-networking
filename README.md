@@ -189,6 +189,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [netbox](https://github.com/digitalocean/netbox) - IP address management (IPAM) and data center infrastructure management (DCIM) tool.
 - [nsot](https://github.com/dropbox/nsot) - Network Source of Truth is an open source IPAM and network inventory database.
 - [phpipam](https://phpipam.net/) - Open-source web IP address management application (IPAM).
+- [Scanopy](https://github.com/scanopy/scanopy) - Network documentation tool that discovers devices on a schedule, draws L2 and L3 diagrams from the network itself, and keeps a device inventory (open source, with paid editions).
 - [TopoAI](https://www.topoai.cc/) - AI-assisted network topology diagram drafts from sanitized natural-language infrastructure scenarios for documentation and handoffs.
 
 # Networking Labs
