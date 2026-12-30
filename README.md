@@ -211,6 +211,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 ## Networking Utilities
 - [chromaterm](https://github.com/hSaria/ChromaTerm) - ChromaTerm is a Python module and script used for coloring the output to terminals.
 - [iproute2](https://github.com/shemminger/iproute2) - The Linux networking toolbox: ip, ss and tc for interfaces, routes, sockets and traffic control.
+- [IPvsIP](https://ipvsip.com) - Zero-tracker browser-local IP, CIDR/VLSM, IPv6, BGP ASN, DNS SPF/DKIM and WireGuard utilities plus a stateless dual-stack curl IP/ASN endpoint.
 - [IPWho](https://www.ipwho.org) - IP geolocation API providing IPv4 and IPv6 location, ASN and ISP information, with a free plan.
 - [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Open-source cross-platform GUI desktop client for FRP (fast reverse proxy), enabling NAT traversal without touching the command line.
 - [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking and diagnostics CLI.
