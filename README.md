@@ -145,6 +145,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [IS-IS Watcher](https://github.com/Vadims06/isiswatcher) - Monitors IS-IS topology changes and PDU updates in real time. Provides event visualization and historical tracking via Topolograph or centralized logging through ELK.
 - [LibreNMS](https://www.librenms.org/) - Network monitoring system that supports automatic discovery, alerting, distributed polling and others.
 - [MRTG](https://oss.oetiker.ch/mrtg/) - The classic SNMP bandwidth graphing tool.
+- [NetCockpit](https://github.com/B2ZO0/netcockpit) - Self-hosted, read-only cockpit that discovers a network and draws its live topology (LLDP/CDP, SNMP, scans), with port-by-port paths and the impact of a device failure.
 - [NetHawk](https://github.com/Flowtriq/nethawk) - Real-time network traffic analysis TUI built in Go. Single binary, zero config, works over SSH. Features bandwidth monitoring, protocol breakdown, top talkers, and DDoS attack detection.
 - [ntopng](https://github.com/ntop/ntopng) - Web-based network traffic analysis and flow monitoring.
 - [Observium](https://observium.org/) - Low-maintenance auto-discovering network monitoring platform.
