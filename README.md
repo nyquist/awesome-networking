@@ -46,6 +46,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources to desig
 - [FD.io VPP](https://fd.io/) - Vector packet processing framework: userspace forwarding at high packet rates.
 - [Open vSwitch](https://www.openvswitch.org/) - Production-quality multilayer virtual switch; the standard switching layer in SDN and hypervisor networking.
 ## VPN
+- [AntiVPN](https://github.com/gkismet/antivpn) - Single-file Bash CLI for deploying and managing a self-hosted Hysteria2 and VLESS-Reality proxy server on Linux via Xray-core, with BBR kernel tuning, nftables UDP port hopping, and firewall setup.
 - [Firezone](https://github.com/firezone/firezone) - Open-source VPN server and egress firewall for Linux built on WireGuard. Firezone is easy to set up (all dependencies are bundled thanks to Chef Omnibus), secure, performant, and self hostable.
 - [Headscale](https://github.com/juanfont/headscale) - Self-hosted coordination server implementing the Tailscale control plane.
 - [Netbird](https://github.com/netbirdio/netbird) - Open-source WireGuard-based mesh VPN with access control, private ACLs and SSO integration.
